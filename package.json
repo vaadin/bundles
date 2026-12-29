@@ -21,8 +21,7 @@
   "module": "vaadin.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/vaadin/web-components.git",
-    "directory": "packages/bundles"
+    "url": "git+https://github.com/vaadin/bundles.git"
   },
   "keywords": [
     "vaadin",
